@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* ---- Header ---- */
+header {
+  background: #007bff;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* ---- Navigation ---- */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav a.active {
+  background: #0056b3;
+}
+
+/* ---- Hero Section ---- */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: white;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* ---- Container ---- */
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  margin-top: 20px;
+}
+
+/* ---- Cards ---- */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* ---- Buttons ---- */
+.btn, .apply-btn {
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  display: inline-block;
+  text-align: center;
+  font-size: 16px;
+}
+
+.reject-btn {
+  background: red;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+  width: 100%;
+}
+
+/* ---- Form Fields ---- */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+/* ---- Footer ---- */
+footer {
+  background: #222;
+  padding: 15px;
+  text-align: center;
+  color: white;
+  margin-top: 300px;
+}
+
+/* ---------------------------------------------------------
+                📱 MOBILE VIEW RESPONSIVE CODE
+   --------------------------------------------------------- */
+@media (max-width: 480px) {
+
+  header {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .hero {
+    margin: 10px;
+    padding: 25px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .btn, .apply-btn, .reject-btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
